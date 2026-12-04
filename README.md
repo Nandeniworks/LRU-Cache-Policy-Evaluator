@@ -3,7 +3,8 @@
 **Case Study No. 68** — *Hash Maps & Doubly Linked Lists*  
 **Course:** Data Structures and Algorithm II (Semester III: Sprint II)  
 **Program:** B.Tech CSE (2025–29), ITM Skills University  
-**Author:** Nandeni ([@Nandeniworks](https://github.com/Nandeniworks))
+**Author:** Nandeni Tiwari ([@Nandeniworks](https://github.com/Nandeniworks))
+**Cohort:** Jeff Bezos  
 
 ---
 
